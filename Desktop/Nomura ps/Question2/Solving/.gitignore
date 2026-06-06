@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.o
+~$*
+Copy of *
+submission.zip
+Output_*.csv
+Output_backup.csv
+Output_check.csv
+Output_final.csv
+Output_new.csv
+Output_test.csv
+input_q3_flat.csv
+.vscode/
+.claude/

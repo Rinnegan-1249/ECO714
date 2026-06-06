@@ -1,0 +1,6 @@
+# Ignore everything except the Nomura PS work
+/*
+!.gitignore
+!/Desktop/
+Desktop/*
+!Desktop/Nomura ps/
